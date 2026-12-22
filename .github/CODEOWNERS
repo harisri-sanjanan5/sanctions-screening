@@ -1,0 +1,10 @@
+# Every change needs a human code owner's approval. Agents can open PRs; they cannot approve them.
+*                                              @harisri-sanjanan5
+
+# Matching behaviour is a financial-crime control: changes need compliance sign-off as well.
+/src/sanctions_screening/normalize.py          @harisri-sanjanan5
+/src/sanctions_screening/matching.py           @harisri-sanjanan5
+/data/                                         @harisri-sanjanan5
+
+/.github/                                      @harisri-sanjanan5
+/AGENTS.md                                     @harisri-sanjanan5
