@@ -1,0 +1,29 @@
+uid,name,entity_type,program,aliases,country,year_of_birth
+AWL-0001,Borislav Kestrin,individual,DEMO-ALPHA,Boris Kestrin;B. Kestrin,RU,1968
+AWL-0002,Marisol Quenteiro Abad,individual,DEMO-BETA,Marisol Quenteiro,VE,1975
+AWL-0003,José Ilarramendi Vega,individual,DEMO-BETA,Pepe Ilarramendi,CO,1981
+AWL-0004,Oryx Meridian Maritime Holdings,entity,DEMO-GAMMA,Oryx Meridian Shipping;OMM Holdings,AE,
+AWL-0005,Tavros Petrochem Trading FZE,entity,DEMO-GAMMA,Tavros Petrochem;Tavros Trading,AE,
+AWL-0006,Nikolai Draven Ostrova,individual,DEMO-ALPHA,Nikolay Ostrova;N. D. Ostrova,BY,1959
+AWL-0007,Sable Crescent Logistics Ltd,entity,DEMO-DELTA,Sable Crescent Freight,CY,
+AWL-0008,Ilse Varnhagen-Moritz,individual,DEMO-DELTA,Ilse Varnhagen,AT,1972
+AWL-0009,Ånund Østervåg-Eldør,individual,DEMO-EPSILON,Anund Ostervaag,NO,1964
+AWL-0010,Bjørn Ødegård Løvlie,individual,DEMO-EPSILON,,NO,1970
+AWL-0011,Mirela Zdravković Tanasić,individual,DEMO-DELTA,Mirela Tanasic,RS,1983
+AWL-0012,Łucja Brzezińska-Wolny,individual,DEMO-EPSILON,,PL,1979
+AWL-0013,Đorđe Halvanović,individual,DEMO-DELTA,Djordje Halvanovic,ME,1966
+AWL-0014,Qasimir Ebrahimzadeh Tavakkol,individual,DEMO-ZETA,Q. E. Tavakkol,IR,1958
+AWL-0015,Grey Petrel,vessel,DEMO-GAMMA,MV Grey Petrel;Petrel Grey,PA,
+AWL-0016,Northwind Saffron,vessel,DEMO-GAMMA,MV Northwind Saffron,LR,
+AWL-0017,Corvane Strategic Metals FZCO,entity,DEMO-ZETA,Corvane Metals,AE,
+AWL-0018,Halcyon Basin Mining Corp,entity,DEMO-ETA,Halcyon Basin,KP,
+AWL-0019,Thessaly Ridge Arms Brokerage,entity,DEMO-ETA,TRAB Brokerage,SY,
+AWL-0020,Yevgenia Marchetti-Orlov,individual,DEMO-ALPHA,Evgenia Orlov;Eugenia Marchetti,RU,1977
+AWL-0021,Darius Ken-Olabode Ashworth,individual,DEMO-THETA,Darius Ashworth,NG,1985
+AWL-0022,Velmont Aerospace Components,entity,DEMO-ETA,Velmont Aero,IR,
+AWL-0023,Siddiq Rahmatullah Qorvani,individual,DEMO-ZETA,S. R. Qorvani,AF,1962
+AWL-0024,Kalinova Hydrocarbons SA,entity,DEMO-GAMMA,Kalinova SA,VE,
+AWL-0025,Amberline Fintrade Ltd,entity,DEMO-THETA,Amberline Trading,SC,
+AWL-0026,Octavian Brask-Wyndham,individual,DEMO-THETA,Tavi Brask,GB,1974
+AWL-0027,Rubeza Polar Shipping,entity,DEMO-GAMMA,Rubeza Shipping,RU,
+AWL-0028,Ashen Lotus Cargo,vessel,DEMO-GAMMA,MV Ashen Lotus,KM,
