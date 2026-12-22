@@ -10,19 +10,19 @@ requires-python = ">=3.12"
 readme = "README.md"
 license = { file = "LICENSE" }
 dependencies = [
-    "fastapi==0.115.14",
-    "uvicorn[standard]==0.34.3",
-    "pydantic==2.11.7",
+    "fastapi==0.168.3",
+    "uvicorn[standard]==0.58.0",
+    "pydantic==2.14.4",
     "rapidfuzz==3.13.0",
     "requests==2.31.0",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "pytest==8.4.1",
     "pytest-cov==6.2.1",
-    "ruff==0.12.4",
+    "ruff==0.17.8",
 ]
 
 [tool.setuptools.packages.find]

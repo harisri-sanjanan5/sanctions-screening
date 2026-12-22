@@ -10,6 +10,11 @@ updates:
     groups:
       python-minor-and-patch:
         update-types: ["minor", "patch"]
+    ignore:
+      # Major versions are planned upgrades with their own issue and review, not automatic bumps.
+      # rapidfuzz in particular changes scores, which needs a screening evaluation. Security updates are unaffected.
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
